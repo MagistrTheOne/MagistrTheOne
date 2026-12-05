@@ -58,31 +58,12 @@ A larger-scale experimental model exploring MoE research, expert upcycling, reas
 
 ---
 
-## 🧠 Research Programs
+## 🧠 Current Research Programs
 
 | Program | Focus | Position |
 | :--- | :--- | :--- |
 | **KLAREN 4E — ORBITAL AI** | Language, multimodal integration, agents, reasoning | Current flagship research |
 | **KLAREN 4E — ZUM 30B** | Larger MoE systems and expert-upcycling experiments | Current experimental model |
-| **NULLXES SHINRA** | Custom language-model architecture and instruction tuning | Previous research |
-| **NULLXES CERBER** | Computer vision and machine perception | Research track |
-| **NULLXES RAIDEN** | Reasoning and advanced model architectures | Research concept |
-| **NULLXES AION** | Embodied intelligence foundations | Research concept |
-
----
-
-## 🧬 Research Heritage
-
-The NULLXES research archive documents earlier model architectures, experiments, and training directions.
-
-| Project | Research Area | Repository |
-| :--- | :--- | :--- |
-| **SHINRA 4B INSTRUCT** | Custom decoder-only language model | [View model](https://huggingface.co/MagistrTheOne/NULLXES-SHINRA-4B-INSTRUCT) |
-| **SVAROG V2** | Compact custom language architecture | [View model](https://huggingface.co/MagistrTheOne/NULLXES-SVAROGV2) |
-| **CERBER CV** | Computer vision and object detection | [View model](https://huggingface.co/MagistrTheOne/CERBER-CV) |
-| **CERBER CV V2** | Vision research iteration | [View model](https://huggingface.co/MagistrTheOne/CERBER-CV-v2) |
-
-Older projects remain part of the research history; they are not presented as the current flagship model family.
 
 ---
 
